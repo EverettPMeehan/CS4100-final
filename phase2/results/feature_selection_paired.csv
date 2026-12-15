@@ -1,0 +1,7 @@
+baseline,challenger,metric,baseline_mean,challenger_mean,mean_diff,win_rate,tie_rate,wilcoxon_p,n_folds
+RF (all 56 features),RF + FS (top 10),f1,0.4464,0.4973,0.0509,0.64,0.06,0.0004,50
+RF (all 56 features),RF + FS (top 10),roc_auc,0.6582,0.6749,0.0167,0.6,0.0,0.0621,50
+RF (all 56 features),RF + FS (top 10),bal_acc,0.5973,0.6342,0.037,0.66,0.04,0.0001,50
+GB (all 56 features),GB + FS (top 10),f1,0.4884,0.4885,0.0,0.02,0.96,0.6547,50
+GB (all 56 features),GB + FS (top 10),roc_auc,0.6594,0.6617,0.0022,0.08,0.92,0.0679,50
+GB (all 56 features),GB + FS (top 10),bal_acc,0.641,0.6408,-0.0002,0.02,0.96,0.6547,50
